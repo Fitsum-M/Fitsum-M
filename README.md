@@ -55,27 +55,6 @@ I'm a passionate developer and tech enthusiast on a mission to build impactful s
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Fitsum-M&theme=radical" alt="GitHub Streak" />
 </div>
 
----
-
-## 🌟 Featured Projects
-
-### [Project Name 1](https://github.com/Fitsum-M/project1)
-Brief description of what this project does and why it's interesting.
-- **Tech Stack**: React, Node.js, MongoDB
-- **Key Features**: Feature 1, Feature 2, Feature 3
-
-### [Project Name 2](https://github.com/Fitsum-M/project2)
-Another cool project description.
-- **Tech Stack**: Python, Django, PostgreSQL
-- **Key Features**: Feature 1, Feature 2, Feature 3
-
----
-
-## 📚 Latest Blog Posts
-
-<!-- Add your blog posts here -->
-- 🔗 [Post Title](link) - Description
-- 🔗 [Another Post](link) - Description
 
 ---
 
