@@ -16,8 +16,7 @@
 
 I'm a passionate developer and tech enthusiast on a mission to build impactful solutions. I love turning ideas into reality through clean code, innovation, and continuous learning.
 
-- 🔭 **Currently working on**: Cutting-edge projects that solve real-world problems
-- 🌱 **Currently learning**:  Backend projects using **Node.js** and **MongoDB**.  
+- 🔭 **Currently working on**: Cutting-edge projects that solve real-world problem  
 - 👯 **Looking to collaborate on**: Open-source projects that make a difference
 - 💡 **Interests**: Full-stack development, cloud architecture, and AI/ML applications
 - 📫 **How to reach me**: [Email](mailto:fitsummulugeta22@gmail.com) | [LinkedIn](https://linkedin.com/in/fitsum-mulugeta-417286395)
@@ -57,13 +56,6 @@ I'm a passionate developer and tech enthusiast on a mission to build impactful s
 
 
 ---
-
-## 🎯 Goals for 2026
-
-- [ ] Contribute to major open-source projects
-- [ ] Build and launch 2 impactful side projects
-- [ ] Write technical blog posts regularly
-- [ ] Master system design and architecture
 
 ---
 
